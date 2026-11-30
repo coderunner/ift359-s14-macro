@@ -1,0 +1,20 @@
+# Scala-CLI & BSP
+.scala-build/
+.bsp/
+.bloop/
+
+# Metals / VS Code / IntelliJ
+.metals/
+project/metals.sbt
+.vscode/
+.idea/
+*.iml
+
+# SBT / Compilation Scala
+target/
+*.class
+*.tasty
+*.log
+
+# macOS
+.DS_Store
